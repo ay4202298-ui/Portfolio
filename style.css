@@ -88,3 +88,18 @@ a { color: inherit; text-decoration: none; }
   .education-card { flex-direction: column; }
   .footer-inner { padding-top: 18px; padding-bottom: 18px; flex-direction: column; align-items: flex-start; }
 }
+.profile-picture {
+    width: 320px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px solid white;
+    box-shadow: 0 15px 40px rgba(118, 87, 232, 0.2);
+}
+
+@media (max-width: 800px) {
+    .profile-picture {
+        width: 260px;
+        height: 310px;
+    }
+}
