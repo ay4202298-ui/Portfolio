@@ -59,9 +59,7 @@ I believe in learning by doing, staying curious, and improving with every challe
 
 I'm always interested in connecting with fellow students, developers, and technology enthusiasts.
 
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 🌐 Portfolio: [Visit my website](YOUR_PORTFOLIO_URL)
-- 📧 Email: YOUR_EMAIL_ADDRESS
+- 📧 Email: ay4202298@gmail.com
 
 ---
 
