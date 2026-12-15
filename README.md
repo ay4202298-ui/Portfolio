@@ -1,45 +1,70 @@
-# BS AI Student Portfolio
+# Hey there! 👋 I'm Ayesha Javeria
 
-A responsive starter portfolio made with plain HTML, CSS, and JavaScript.
+### 🎓 BS Artificial Intelligence Student | Aspiring AI Professional
 
-## Before publishing
-1. Open `index.html`.
-2. Replace every `Your Name` / `YN` placeholder with your name and initials.
-3. Replace `your.email@example.com` with an email address you are comfortable publishing.
-4. Replace the LinkedIn and GitHub links with your own profile URLs.
-5. Edit project cards so they describe work you have actually completed. Remove claims you cannot demonstrate.
-6. Update education details if needed.
+I'm an undergraduate Artificial Intelligence student at **National University of Sciences and Technology (NUST), Pakistan**, interested in technology, programming, and the possibilities of Artificial Intelligence.
 
-## Preview on your computer
-Open `index.html` in a browser. You can also open the folder in VS Code and use the Live Server extension.
+I'm currently building my foundation in computer science, exploring programming, and turning what I learn into practical projects.
 
-## Publish with GitHub Pages
-1. Create or sign in to a GitHub account.
-2. Create a new public repository named `yourusername.github.io` (replace `yourusername` with your GitHub username).
-3. Upload `index.html`, `style.css`, and `script.js` to the repository's root (top-level) folder.
-4. Open the repository's **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Choose branch **main** and folder **/(root)**, then click **Save**.
-7. Wait a few minutes. Your site should appear at `https://yourusername.github.io/`.
+---
 
-If you use a repository with a different name, the URL is usually `https://yourusername.github.io/repository-name/`.
+## 🌱 About Me
 
-## Git from VS Code (optional)
-Open the portfolio folder in VS Code, open Terminal, then run:
+- 🎓 Studying **BS Artificial Intelligence at NUST**
+- 💻 Exploring programming and software development
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🧠 Learning to approach problems with logic and creativity
+- 🚀 Focused on growing through hands-on projects and continuous learning
 
-```bash
-git init
-git add .
-git commit -m "Create my portfolio website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
+## 🔭 Currently Exploring
 
-Create the empty GitHub repository first. Replace the remote URL with your repository's actual URL. For future changes:
+- C++ Programming
+- Artificial Intelligence fundamentals
+- Database Management and SQL
+- Web Development
+- Git and GitHub
 
-```bash
-git add .
-git commit -m "Update portfolio"
-git push
-```
+## 🛠️ Tech Stack & Tools
+
+**Languages & Development**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Tools**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📌 Featured Projects
+
+Here are some projects from my learning journey:
+
+- **Personal Portfolio Website** — My personal space to showcase my background, interests, and development journey.
+- **C++ Programming Practice** — Practicing programming fundamentals, loops, conditions, and problem-solving.
+- **University Coursework** — Exploring computing, databases, and foundational AI-related concepts.
+
+*Project repositories will be linked here as they are published.*
+
+## 🎯 My Goal
+
+To develop strong technical foundations, build meaningful projects, and grow into a skilled professional in Artificial Intelligence.
+
+I believe in learning by doing, staying curious, and improving with every challenge.
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with fellow students, developers, and technology enthusiasts.
+
+- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- 🌐 Portfolio: [Visit my website](YOUR_PORTFOLIO_URL)
+- 📧 Email: YOUR_EMAIL_ADDRESS
+
+---
+
+<p align="center">
+  <i>Learning today. Building tomorrow. ✨</i>
+</p>
